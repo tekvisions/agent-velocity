@@ -1,0 +1,47 @@
+name: commit-identity
+
+# Niko's rule: one git identity. Every commit must be authored and committed as
+# tekvisions <techtalevisions@gmail.com>. GitHub's own noreply/actions addresses are allowed
+# (web merges, Actions). Anything else fails this check.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  commit-identity:
+    name: commit-identity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify author and committer emails
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -u
+          OK="techtalevisions@gmail.com"
+          ZERO=0000000000000000000000000000000000000000
+          if [ "$EVENT" = "pull_request" ]; then
+            range="$BASE_SHA..$HEAD_SHA"
+          elif [ "$BEFORE" != "$ZERO" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            range="$BEFORE..$HEAD_SHA"
+          else
+            base=$(git merge-base "origin/$DEFAULT_BRANCH" "$HEAD_SHA" 2>/dev/null || true)
+            if [ -n "$base" ] && [ "$base" != "$HEAD_SHA" ]; then range="$base..$HEAD_SHA"; else range="-1 $HEAD_SHA"; fi
+          fi
+          echo "Checking range: $range"
+          bad=$(git log --format='%h %ae %ce' $range | awk -v ok="$OK" 'function good(e){return e==ok || e=="noreply@github.com" || e=="actions@users.noreply.github.com"} NF==3 && (!good($2) || !good($3)) {print}')
+          if [ -n "$bad" ]; then
+            echo "::error::Commits must be authored and committed as tekvisions <$OK>. Offending commits (sha author committer):"
+            echo "$bad"
+            exit 1
+          fi
+          echo "All commits are tekvisions <$OK> (or GitHub noreply/actions)."
