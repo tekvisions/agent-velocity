@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T20:21:21.301993+00:00",
-  "generated_date": "2026-12-28",
+  "generated_at": "2026-12-29T17:34:35.009048+00:00",
+  "generated_date": "2026-12-29",
   "repo_count": 14,
   "categories": [
     "CLI",
@@ -11,17 +11,44 @@
   "trending": [
     "QwenLM/qwen-code",
     "Kilo-Org/kilocode",
-    "charmbracelet/crush"
+    "openai/codex"
   ],
   "movers": [
+    {
+      "repo": "QwenLM/qwen-code",
+      "name": "qwen-code",
+      "owner": "QwenLM",
+      "rank": 1,
+      "rank_delta": 0,
+      "momentum": 100,
+      "commit_delta": 1527
+    },
     {
       "repo": "Kilo-Org/kilocode",
       "name": "kilocode",
       "owner": "Kilo-Org",
       "rank": 2,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "momentum": 92,
-      "commit_delta": 140
+      "commit_delta": 149
+    },
+    {
+      "repo": "openai/codex",
+      "name": "codex",
+      "owner": "openai",
+      "rank": 4,
+      "rank_delta": 0,
+      "momentum": 90,
+      "commit_delta": 61
+    },
+    {
+      "repo": "charmbracelet/crush",
+      "name": "crush",
+      "owner": "charmbracelet",
+      "rank": 3,
+      "rank_delta": 0,
+      "momentum": 91,
+      "commit_delta": 26
     }
   ],
   "repos": [
@@ -31,36 +58,32 @@
       "owner": "QwenLM",
       "category": "CLI",
       "blurb": "Alibaba's Qwen-powered command-line coding agent.",
-      "stars": 31644,
-      "forks": 3686,
-      "open_issues": 2619,
+      "stars": 31676,
+      "forks": 3692,
+      "open_issues": 2601,
       "contributors": 712,
-      "open_prs": 676,
+      "open_prs": 657,
       "release_cadence_days": 0.0,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
       "html_url": "https://github.com/QwenLM/qwen-code",
-      "pushed_at": "2026-12-28T20:15:10Z",
-      "last_release": "sdk-typescript-v0.1.63",
-      "last_release_at": "2026-12-28T04:10:08Z",
+      "pushed_at": "2026-12-29T17:32:47Z",
+      "last_release": "sdk-typescript-v0.1.64",
+      "last_release_at": "2026-12-29T01:35:33Z",
       "monthly_commits": [
-        1271,
-        1025,
-        1193,
-        1378,
-        1466,
+        1295,
+        1006,
+        1180,
+        1385,
+        1473,
         3000
       ],
       "recent4w_commits": 3000,
-      "prior4w_commits": 1466,
-      "commit_delta": 1534,
+      "prior4w_commits": 1473,
+      "commit_delta": 1527,
       "momentum": 100,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 28151
-        },
         {
           "date": "2026-09-28",
           "stars": 28197
@@ -416,15 +439,14 @@
         {
           "date": "2026-12-28",
           "stars": 31644
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 31676
         }
       ],
       "rank": 1,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 2,
-          "momentum": 91
-        },
         {
           "date": "2026-09-28",
           "rank": 2,
@@ -869,6 +891,11 @@
           "date": "2026-12-28",
           "rank": 1,
           "momentum": 100
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 1,
+          "momentum": 100
         }
       ],
       "rank_prev": 1,
@@ -882,36 +909,32 @@
       "owner": "Kilo-Org",
       "category": "IDE / Editor",
       "blurb": "Open-source AI coding agent for VS Code (Cline/Roo lineage).",
-      "stars": 28432,
-      "forks": 3512,
-      "open_issues": 1242,
+      "stars": 28440,
+      "forks": 3519,
+      "open_issues": 1256,
       "contributors": 1279,
-      "open_prs": 412,
+      "open_prs": 423,
       "release_cadence_days": 4.2,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://kilo.ai/",
       "html_url": "https://github.com/Kilo-Org/kilocode",
-      "pushed_at": "2026-12-28T19:50:05Z",
+      "pushed_at": "2026-12-29T15:59:03Z",
       "last_release": "jetbrains/v7.2.1",
       "last_release_at": "2026-12-28T14:39:42Z",
       "monthly_commits": [
-        2183,
-        2349,
-        2297,
-        1268,
-        595,
-        735
+        2126,
+        2415,
+        2303,
+        1174,
+        599,
+        748
       ],
-      "recent4w_commits": 735,
-      "prior4w_commits": 595,
-      "commit_delta": 140,
+      "recent4w_commits": 748,
+      "prior4w_commits": 599,
+      "commit_delta": 149,
       "momentum": 92,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 27424
-        },
         {
           "date": "2026-09-28",
           "stars": 27428
@@ -1267,15 +1290,14 @@
         {
           "date": "2026-12-28",
           "stars": 28432
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 28440
         }
       ],
       "rank": 2,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 3,
-          "momentum": 88
-        },
         {
           "date": "2026-09-28",
           "rank": 3,
@@ -1720,10 +1742,15 @@
           "date": "2026-12-28",
           "rank": 2,
           "momentum": 92
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 2,
+          "momentum": 92
         }
       ],
-      "rank_prev": 3,
-      "rank_delta": 1,
+      "rank_prev": 2,
+      "rank_delta": 0,
       "peak_rank": 2,
       "tracked_days": 91
     },
@@ -1733,36 +1760,32 @@
       "owner": "charmbracelet",
       "category": "CLI",
       "blurb": "Charm's glamorous terminal-based AI coding agent.",
-      "stars": 29886,
-      "forks": 2446,
-      "open_issues": 652,
+      "stars": 29890,
+      "forks": 2449,
+      "open_issues": 654,
       "contributors": 180,
-      "open_prs": 362,
+      "open_prs": 364,
       "release_cadence_days": 6.9,
       "language": "Go",
       "archived": false,
       "homepage": "https://crush.charm.land",
       "html_url": "https://github.com/charmbracelet/crush",
-      "pushed_at": "2026-12-28T19:01:54Z",
+      "pushed_at": "2026-12-29T13:42:49Z",
       "last_release": "v1.2.1",
       "last_release_at": "2026-12-24T21:42:20Z",
       "monthly_commits": [
-        310,
-        120,
-        183,
-        133,
-        469,
-        526
+        319,
+        112,
+        188,
+        156,
+        474,
+        500
       ],
-      "recent4w_commits": 526,
-      "prior4w_commits": 469,
-      "commit_delta": 57,
+      "recent4w_commits": 500,
+      "prior4w_commits": 474,
+      "commit_delta": 26,
       "momentum": 91,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 28325
-        },
         {
           "date": "2026-09-28",
           "stars": 28344
@@ -2118,15 +2141,14 @@
         {
           "date": "2026-12-28",
           "stars": 29886
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 29890
         }
       ],
       "rank": 3,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 7,
-          "momentum": 61
-        },
         {
           "date": "2026-09-28",
           "rank": 8,
@@ -2571,10 +2593,15 @@
           "date": "2026-12-28",
           "rank": 3,
           "momentum": 91
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 3,
+          "momentum": 91
         }
       ],
-      "rank_prev": 2,
-      "rank_delta": -1,
+      "rank_prev": 3,
+      "rank_delta": 0,
       "peak_rank": 1,
       "tracked_days": 91
     },
@@ -2584,9 +2611,9 @@
       "owner": "openai",
       "category": "CLI",
       "blurb": "OpenAI's open-source coding agent for the terminal.",
-      "stars": 140427,
-      "forks": 22237,
-      "open_issues": 31446,
+      "stars": 140575,
+      "forks": 22265,
+      "open_issues": 31593,
       "contributors": 786,
       "open_prs": 158,
       "release_cadence_days": null,
@@ -2598,22 +2625,18 @@
       "last_release": "rust-v0.180.0",
       "last_release_at": "2026-12-23T01:47:07Z",
       "monthly_commits": [
-        873,
-        1223,
-        1577,
-        1282,
-        1470,
-        1495
+        880,
+        1225,
+        1609,
+        1278,
+        1431,
+        1492
       ],
-      "recent4w_commits": 1495,
-      "prior4w_commits": 1470,
-      "commit_delta": 25,
+      "recent4w_commits": 1492,
+      "prior4w_commits": 1431,
+      "commit_delta": 61,
       "momentum": 90,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 126728
-        },
         {
           "date": "2026-09-28",
           "stars": 126961
@@ -2969,15 +2992,14 @@
         {
           "date": "2026-12-28",
           "stars": 140427
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 140575
         }
       ],
       "rank": 4,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 1,
-          "momentum": 92
-        },
         {
           "date": "2026-09-28",
           "rank": 1,
@@ -3422,6 +3444,11 @@
           "date": "2026-12-28",
           "rank": 4,
           "momentum": 90
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 4,
+          "momentum": 90
         }
       ],
       "rank_prev": 4,
@@ -3435,24 +3462,24 @@
       "owner": "sst",
       "category": "CLI",
       "blurb": "The open-source, provider-agnostic AI coding agent for the terminal.",
-      "stars": 237226,
-      "forks": 32885,
-      "open_issues": 3733,
+      "stars": 237525,
+      "forks": 32940,
+      "open_issues": 3818,
       "contributors": 1128,
-      "open_prs": 1452,
-      "release_cadence_days": 0.6,
+      "open_prs": 1493,
+      "release_cadence_days": 1.4,
       "language": "Rust",
       "archived": false,
       "homepage": "https://opencode.ai",
       "html_url": "https://github.com/anomalyco/opencode",
-      "pushed_at": "2026-12-28T20:11:05Z",
-      "last_release": "v2.6.7",
-      "last_release_at": "2026-12-22T10:06:34Z",
+      "pushed_at": "2026-12-29T17:32:30Z",
+      "last_release": "v2.7.0",
+      "last_release_at": "2026-12-29T08:51:22Z",
       "monthly_commits": [
-        1519,
-        1930,
-        1539,
-        2136,
+        1510,
+        1935,
+        1517,
+        2283,
         3000,
         3000
       ],
@@ -3461,10 +3488,6 @@
       "commit_delta": 0,
       "momentum": 90,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 210356
-        },
         {
           "date": "2026-09-28",
           "stars": 210592
@@ -3820,15 +3843,14 @@
         {
           "date": "2026-12-28",
           "stars": 237226
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 237525
         }
       ],
       "rank": 5,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 9,
-          "momentum": 58
-        },
         {
           "date": "2026-09-28",
           "rank": 7,
@@ -4273,6 +4295,11 @@
           "date": "2026-12-28",
           "rank": 5,
           "momentum": 90
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 5,
+          "momentum": 90
         }
       ],
       "rank_prev": 5,
@@ -4286,36 +4313,32 @@
       "owner": "OpenHands",
       "category": "Autonomous",
       "blurb": "A platform for autonomous software-engineering agents.",
-      "stars": 96602,
-      "forks": 13018,
-      "open_issues": 1546,
+      "stars": 96658,
+      "forks": 13037,
+      "open_issues": 1556,
       "contributors": 619,
-      "open_prs": 745,
+      "open_prs": 751,
       "release_cadence_days": 1.7,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://openhands.dev",
       "html_url": "https://github.com/OpenHands/OpenHands",
-      "pushed_at": "2026-12-28T12:03:31Z",
+      "pushed_at": "2026-12-29T16:20:36Z",
       "last_release": "v1.60.0",
       "last_release_at": "2026-12-24T11:55:30Z",
       "monthly_commits": [
-        252,
-        175,
-        235,
-        445,
-        473,
-        383
+        241,
+        177,
+        244,
+        449,
+        458,
+        381
       ],
-      "recent4w_commits": 383,
-      "prior4w_commits": 473,
-      "commit_delta": -90,
+      "recent4w_commits": 381,
+      "prior4w_commits": 458,
+      "commit_delta": -77,
       "momentum": 86,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 89285
-        },
         {
           "date": "2026-09-28",
           "stars": 89394
@@ -4671,15 +4694,14 @@
         {
           "date": "2026-12-28",
           "stars": 96602
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 96658
         }
       ],
       "rank": 6,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 5,
-          "momentum": 68
-        },
         {
           "date": "2026-09-28",
           "rank": 5,
@@ -5124,6 +5146,11 @@
           "date": "2026-12-28",
           "rank": 6,
           "momentum": 86
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 6,
+          "momentum": 86
         }
       ],
       "rank_prev": 6,
@@ -5137,36 +5164,32 @@
       "owner": "anthropics",
       "category": "CLI",
       "blurb": "Anthropic's agentic coding tool that lives in your terminal.",
-      "stars": 160808,
-      "forks": 24901,
-      "open_issues": 12788,
+      "stars": 160895,
+      "forks": 24914,
+      "open_issues": 12869,
       "contributors": 60,
-      "open_prs": 602,
+      "open_prs": 603,
       "release_cadence_days": 0.5,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://code.claude.com/docs/en/overview",
       "html_url": "https://github.com/anthropics/claude-code",
-      "pushed_at": "2026-12-28T18:44:18Z",
+      "pushed_at": "2026-12-29T06:20:04Z",
       "last_release": "v2.1.358",
       "last_release_at": "2026-12-24T03:55:01Z",
       "monthly_commits": [
-        27,
+        26,
         29,
-        149,
+        152,
         61,
-        231,
-        154
+        230,
+        153
       ],
-      "recent4w_commits": 154,
-      "prior4w_commits": 231,
+      "recent4w_commits": 153,
+      "prior4w_commits": 230,
       "commit_delta": -77,
       "momentum": 53,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 148300
-        },
         {
           "date": "2026-09-28",
           "stars": 148455
@@ -5522,15 +5545,14 @@
         {
           "date": "2026-12-28",
           "stars": 160808
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 160895
         }
       ],
       "rank": 7,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 6,
-          "momentum": 64
-        },
         {
           "date": "2026-09-28",
           "rank": 6,
@@ -5975,6 +5997,11 @@
           "date": "2026-12-28",
           "rank": 7,
           "momentum": 53
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 7,
+          "momentum": 53
         }
       ],
       "rank_prev": 7,
@@ -5988,36 +6015,32 @@
       "owner": "block",
       "category": "CLI",
       "blurb": "Block's open, extensible AI agent that codes and runs tasks.",
-      "stars": 58324,
-      "forks": 6858,
-      "open_issues": 729,
+      "stars": 58361,
+      "forks": 6862,
+      "open_issues": 740,
       "contributors": 741,
-      "open_prs": 214,
+      "open_prs": 215,
       "release_cadence_days": 2.2,
       "language": "Rust",
       "archived": false,
       "homepage": "https://goose-docs.ai/",
       "html_url": "https://github.com/aaif-goose/goose",
-      "pushed_at": "2026-12-25T17:30:48Z",
+      "pushed_at": "2026-12-29T00:26:35Z",
       "last_release": "v1.64.0",
       "last_release_at": "2026-12-17T17:58:54Z",
       "monthly_commits": [
-        259,
-        343,
-        208,
-        148,
-        250,
+        253,
+        338,
+        207,
+        147,
+        245,
         113
       ],
       "recent4w_commits": 113,
-      "prior4w_commits": 250,
-      "commit_delta": -137,
+      "prior4w_commits": 245,
+      "commit_delta": -132,
       "momentum": 45,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 54703
-        },
         {
           "date": "2026-09-28",
           "stars": 54737
@@ -6373,15 +6396,14 @@
         {
           "date": "2026-12-28",
           "stars": 58324
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 58361
         }
       ],
       "rank": 8,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 10,
-          "momentum": 57
-        },
         {
           "date": "2026-09-28",
           "rank": 9,
@@ -6826,6 +6848,11 @@
           "date": "2026-12-28",
           "rank": 8,
           "momentum": 45
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 8,
+          "momentum": 45
         }
       ],
       "rank_prev": 8,
@@ -6839,11 +6866,11 @@
       "owner": "google-gemini",
       "category": "CLI",
       "blurb": "Google's open-source AI agent that brings Gemini to your terminal.",
-      "stars": 110359,
-      "forks": 15247,
-      "open_issues": 927,
+      "stars": 110387,
+      "forks": 15260,
+      "open_issues": 951,
       "contributors": 709,
-      "open_prs": 351,
+      "open_prs": 361,
       "release_cadence_days": 2.0,
       "language": "TypeScript",
       "archived": false,
@@ -6853,22 +6880,18 @@
       "last_release": "v0.74.1",
       "last_release_at": "2026-12-17T20:49:21Z",
       "monthly_commits": [
-        47,
+        46,
         60,
-        57,
-        111,
-        89,
+        60,
+        114,
+        83,
         40
       ],
       "recent4w_commits": 40,
-      "prior4w_commits": 89,
-      "commit_delta": -49,
+      "prior4w_commits": 83,
+      "commit_delta": -43,
       "momentum": 35,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 107165
-        },
         {
           "date": "2026-09-28",
           "stars": 107173
@@ -7224,15 +7247,14 @@
         {
           "date": "2026-12-28",
           "stars": 110359
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 110387
         }
       ],
       "rank": 9,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 11,
-          "momentum": 41
-        },
         {
           "date": "2026-09-28",
           "rank": 11,
@@ -7677,6 +7699,11 @@
           "date": "2026-12-28",
           "rank": 9,
           "momentum": 35
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 9,
+          "momentum": 35
         }
       ],
       "rank_prev": 9,
@@ -7690,11 +7717,11 @@
       "owner": "cline",
       "category": "IDE / Editor",
       "blurb": "Autonomous coding agent right in your IDE (VS Code).",
-      "stars": 72418,
-      "forks": 8282,
+      "stars": 72433,
+      "forks": 8294,
       "open_issues": 1928,
       "contributors": 357,
-      "open_prs": 1022,
+      "open_prs": 1026,
       "release_cadence_days": 0.0,
       "language": "TypeScript",
       "archived": false,
@@ -7704,22 +7731,18 @@
       "last_release": "v4.1.30",
       "last_release_at": "2026-12-16T20:55:44Z",
       "monthly_commits": [
-        346,
-        389,
-        306,
-        246,
-        76,
+        366,
+        365,
+        324,
+        230,
+        74,
         22
       ],
       "recent4w_commits": 22,
-      "prior4w_commits": 76,
-      "commit_delta": -54,
+      "prior4w_commits": 74,
+      "commit_delta": -52,
       "momentum": 31,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 69432
-        },
         {
           "date": "2026-09-28",
           "stars": 69487
@@ -8075,15 +8098,14 @@
         {
           "date": "2026-12-28",
           "stars": 72418
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 72433
         }
       ],
       "rank": 10,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 4,
-          "momentum": 71
-        },
         {
           "date": "2026-09-28",
           "rank": 4,
@@ -8528,6 +8550,11 @@
           "date": "2026-12-28",
           "rank": 10,
           "momentum": 31
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 10,
+          "momentum": 31
         }
       ],
       "rank_prev": 10,
@@ -8541,11 +8568,11 @@
       "owner": "yetone",
       "category": "IDE / Editor",
       "blurb": "Cursor-style AI coding, natively in Neovim.",
-      "stars": 18229,
-      "forks": 891,
-      "open_issues": 52,
+      "stars": 18228,
+      "forks": 892,
+      "open_issues": 53,
       "contributors": 315,
-      "open_prs": 30,
+      "open_prs": 31,
       "release_cadence_days": 0.7,
       "language": "Lua",
       "archived": false,
@@ -8557,20 +8584,16 @@
       "monthly_commits": [
         37,
         54,
-        99,
-        109,
-        173,
-        27
+        106,
+        105,
+        172,
+        25
       ],
-      "recent4w_commits": 27,
-      "prior4w_commits": 173,
-      "commit_delta": -146,
+      "recent4w_commits": 25,
+      "prior4w_commits": 172,
+      "commit_delta": -147,
       "momentum": 27,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 18164
-        },
         {
           "date": "2026-09-28",
           "stars": 18166
@@ -8926,15 +8949,14 @@
         {
           "date": "2026-12-28",
           "stars": 18229
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 18228
         }
       ],
       "rank": 11,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 8,
-          "momentum": 60
-        },
         {
           "date": "2026-09-28",
           "rank": 10,
@@ -9379,6 +9401,11 @@
           "date": "2026-12-28",
           "rank": 11,
           "momentum": 27
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 11,
+          "momentum": 27
         }
       ],
       "rank_prev": 11,
@@ -9393,10 +9420,10 @@
       "category": "IDE / Editor",
       "blurb": "Build, share & run custom AI code agents inside your IDE.",
       "stars": 36752,
-      "forks": 5661,
+      "forks": 5663,
       "open_issues": 905,
       "contributors": 507,
-      "open_prs": 665,
+      "open_prs": 666,
       "release_cadence_days": 3.3,
       "language": "TypeScript",
       "archived": false,
@@ -9418,10 +9445,6 @@
       "commit_delta": 0,
       "momentum": 18,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 36044
-        },
         {
           "date": "2026-09-28",
           "stars": 36054
@@ -9777,15 +9800,14 @@
         {
           "date": "2026-12-28",
           "stars": 36752
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 36752
         }
       ],
       "rank": 12,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 12,
-          "momentum": 28
-        },
         {
           "date": "2026-09-28",
           "rank": 12,
@@ -10230,6 +10252,11 @@
           "date": "2026-12-28",
           "rank": 12,
           "momentum": 18
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 12,
+          "momentum": 18
         }
       ],
       "rank_prev": 12,
@@ -10243,11 +10270,11 @@
       "owner": "Aider-AI",
       "category": "CLI",
       "blurb": "AI pair programming in your terminal \u2014 edits across your repo.",
-      "stars": 50643,
-      "forks": 5218,
-      "open_issues": 2101,
+      "stars": 50647,
+      "forks": 5222,
+      "open_issues": 2103,
       "contributors": 182,
-      "open_prs": 642,
+      "open_prs": 644,
       "release_cadence_days": 10.6,
       "language": "Python",
       "archived": false,
@@ -10269,10 +10296,6 @@
       "commit_delta": 0,
       "momentum": 10,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 49215
-        },
         {
           "date": "2026-09-28",
           "stars": 49240
@@ -10628,15 +10651,14 @@
         {
           "date": "2026-12-28",
           "stars": 50643
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 50647
         }
       ],
       "rank": 13,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 13,
-          "momentum": 10
-        },
         {
           "date": "2026-09-28",
           "rank": 13,
@@ -11081,6 +11103,11 @@
           "date": "2026-12-28",
           "rank": 13,
           "momentum": 10
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 13,
+          "momentum": 10
         }
       ],
       "rank_prev": 13,
@@ -11095,7 +11122,7 @@
       "category": "Autonomous",
       "blurb": "Princeton's agent that fixes real GitHub issues autonomously.",
       "stars": 21051,
-      "forks": 2306,
+      "forks": 2309,
       "open_issues": 207,
       "contributors": 101,
       "open_prs": 134,
@@ -11120,10 +11147,6 @@
       "commit_delta": 0,
       "momentum": 10,
       "stars_history": [
-        {
-          "date": "2026-09-27",
-          "stars": 20424
-        },
         {
           "date": "2026-09-28",
           "stars": 20436
@@ -11479,15 +11502,14 @@
         {
           "date": "2026-12-28",
           "stars": 21051
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 21051
         }
       ],
       "rank": 14,
       "rank_history": [
-        {
-          "date": "2026-09-27",
-          "rank": 14,
-          "momentum": 10
-        },
         {
           "date": "2026-09-28",
           "rank": 14,
@@ -11930,6 +11952,11 @@
         },
         {
           "date": "2026-12-28",
+          "rank": 14,
+          "momentum": 10
+        },
+        {
+          "date": "2026-12-29",
           "rank": 14,
           "momentum": 10
         }
