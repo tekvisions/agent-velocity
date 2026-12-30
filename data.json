@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:34:35.009048+00:00",
-  "generated_date": "2026-12-29",
+  "generated_at": "2026-12-30T17:19:24.873312+00:00",
+  "generated_date": "2026-12-30",
   "repo_count": 14,
   "categories": [
     "CLI",
@@ -15,40 +15,22 @@
   ],
   "movers": [
     {
-      "repo": "QwenLM/qwen-code",
-      "name": "qwen-code",
-      "owner": "QwenLM",
-      "rank": 1,
-      "rank_delta": 0,
-      "momentum": 100,
-      "commit_delta": 1527
-    },
-    {
-      "repo": "Kilo-Org/kilocode",
-      "name": "kilocode",
-      "owner": "Kilo-Org",
-      "rank": 2,
-      "rank_delta": 0,
-      "momentum": 92,
-      "commit_delta": 149
-    },
-    {
       "repo": "openai/codex",
       "name": "codex",
       "owner": "openai",
-      "rank": 4,
-      "rank_delta": 0,
+      "rank": 3,
+      "rank_delta": 1,
       "momentum": 90,
-      "commit_delta": 61
+      "commit_delta": 38
     },
     {
-      "repo": "charmbracelet/crush",
-      "name": "crush",
-      "owner": "charmbracelet",
-      "rank": 3,
-      "rank_delta": 0,
-      "momentum": 91,
-      "commit_delta": 26
+      "repo": "sst/opencode",
+      "name": "opencode",
+      "owner": "sst",
+      "rank": 4,
+      "rank_delta": 1,
+      "momentum": 90,
+      "commit_delta": 0
     }
   ],
   "repos": [
@@ -58,36 +40,32 @@
       "owner": "QwenLM",
       "category": "CLI",
       "blurb": "Alibaba's Qwen-powered command-line coding agent.",
-      "stars": 31676,
-      "forks": 3692,
-      "open_issues": 2601,
-      "contributors": 712,
-      "open_prs": 657,
+      "stars": 31707,
+      "forks": 3697,
+      "open_issues": 2660,
+      "contributors": 714,
+      "open_prs": 720,
       "release_cadence_days": 0.0,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
       "html_url": "https://github.com/QwenLM/qwen-code",
-      "pushed_at": "2026-12-29T17:32:47Z",
-      "last_release": "sdk-typescript-v0.1.64",
-      "last_release_at": "2026-12-29T01:35:33Z",
+      "pushed_at": "2026-12-30T17:18:06Z",
+      "last_release": "sdk-typescript-v0.1.65",
+      "last_release_at": "2026-12-30T05:43:12Z",
       "monthly_commits": [
-        1295,
-        1006,
-        1180,
-        1385,
-        1473,
+        1292,
+        1014,
+        1160,
+        1423,
+        1455,
         3000
       ],
       "recent4w_commits": 3000,
-      "prior4w_commits": 1473,
-      "commit_delta": 1527,
+      "prior4w_commits": 1455,
+      "commit_delta": 1545,
       "momentum": 100,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 28197
-        },
         {
           "date": "2026-09-29",
           "stars": 28222
@@ -443,15 +421,14 @@
         {
           "date": "2026-12-29",
           "stars": 31676
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 31707
         }
       ],
       "rank": 1,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 2,
-          "momentum": 91
-        },
         {
           "date": "2026-09-29",
           "rank": 2,
@@ -896,6 +873,11 @@
           "date": "2026-12-29",
           "rank": 1,
           "momentum": 100
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 1,
+          "momentum": 100
         }
       ],
       "rank_prev": 1,
@@ -909,36 +891,32 @@
       "owner": "Kilo-Org",
       "category": "IDE / Editor",
       "blurb": "Open-source AI coding agent for VS Code (Cline/Roo lineage).",
-      "stars": 28440,
-      "forks": 3519,
-      "open_issues": 1256,
+      "stars": 28446,
+      "forks": 3523,
+      "open_issues": 1274,
       "contributors": 1279,
-      "open_prs": 423,
+      "open_prs": 429,
       "release_cadence_days": 4.2,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://kilo.ai/",
       "html_url": "https://github.com/Kilo-Org/kilocode",
-      "pushed_at": "2026-12-29T15:59:03Z",
+      "pushed_at": "2026-12-30T17:14:35Z",
       "last_release": "jetbrains/v7.2.1",
       "last_release_at": "2026-12-28T14:39:42Z",
       "monthly_commits": [
-        2126,
-        2415,
-        2303,
-        1174,
-        599,
-        748
+        2033,
+        2578,
+        2197,
+        1114,
+        615,
+        742
       ],
-      "recent4w_commits": 748,
-      "prior4w_commits": 599,
-      "commit_delta": 149,
+      "recent4w_commits": 742,
+      "prior4w_commits": 615,
+      "commit_delta": 127,
       "momentum": 92,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 27428
-        },
         {
           "date": "2026-09-29",
           "stars": 27442
@@ -1294,15 +1272,14 @@
         {
           "date": "2026-12-29",
           "stars": 28440
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 28446
         }
       ],
       "rank": 2,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 3,
-          "momentum": 89
-        },
         {
           "date": "2026-09-29",
           "rank": 3,
@@ -1747,6 +1724,11 @@
           "date": "2026-12-29",
           "rank": 2,
           "momentum": 92
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 2,
+          "momentum": 92
         }
       ],
       "rank_prev": 2,
@@ -1755,865 +1737,14 @@
       "tracked_days": 91
     },
     {
-      "repo": "charmbracelet/crush",
-      "name": "crush",
-      "owner": "charmbracelet",
-      "category": "CLI",
-      "blurb": "Charm's glamorous terminal-based AI coding agent.",
-      "stars": 29890,
-      "forks": 2449,
-      "open_issues": 654,
-      "contributors": 180,
-      "open_prs": 364,
-      "release_cadence_days": 6.9,
-      "language": "Go",
-      "archived": false,
-      "homepage": "https://crush.charm.land",
-      "html_url": "https://github.com/charmbracelet/crush",
-      "pushed_at": "2026-12-29T13:42:49Z",
-      "last_release": "v1.2.1",
-      "last_release_at": "2026-12-24T21:42:20Z",
-      "monthly_commits": [
-        319,
-        112,
-        188,
-        156,
-        474,
-        500
-      ],
-      "recent4w_commits": 500,
-      "prior4w_commits": 474,
-      "commit_delta": 26,
-      "momentum": 91,
-      "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 28344
-        },
-        {
-          "date": "2026-09-29",
-          "stars": 28360
-        },
-        {
-          "date": "2026-09-30",
-          "stars": 28386
-        },
-        {
-          "date": "2026-10-01",
-          "stars": 28434
-        },
-        {
-          "date": "2026-10-02",
-          "stars": 28450
-        },
-        {
-          "date": "2026-10-03",
-          "stars": 28471
-        },
-        {
-          "date": "2026-10-04",
-          "stars": 28482
-        },
-        {
-          "date": "2026-10-05",
-          "stars": 28496
-        },
-        {
-          "date": "2026-10-06",
-          "stars": 28505
-        },
-        {
-          "date": "2026-10-08",
-          "stars": 28546
-        },
-        {
-          "date": "2026-10-09",
-          "stars": 28567
-        },
-        {
-          "date": "2026-10-10",
-          "stars": 28588
-        },
-        {
-          "date": "2026-10-11",
-          "stars": 28594
-        },
-        {
-          "date": "2026-10-12",
-          "stars": 28603
-        },
-        {
-          "date": "2026-10-13",
-          "stars": 28625
-        },
-        {
-          "date": "2026-10-14",
-          "stars": 28632
-        },
-        {
-          "date": "2026-10-15",
-          "stars": 28656
-        },
-        {
-          "date": "2026-10-16",
-          "stars": 28675
-        },
-        {
-          "date": "2026-10-17",
-          "stars": 28680
-        },
-        {
-          "date": "2026-10-18",
-          "stars": 28687
-        },
-        {
-          "date": "2026-10-19",
-          "stars": 28706
-        },
-        {
-          "date": "2026-10-20",
-          "stars": 28725
-        },
-        {
-          "date": "2026-10-21",
-          "stars": 28732
-        },
-        {
-          "date": "2026-10-22",
-          "stars": 28750
-        },
-        {
-          "date": "2026-10-23",
-          "stars": 28769
-        },
-        {
-          "date": "2026-10-24",
-          "stars": 28785
-        },
-        {
-          "date": "2026-10-25",
-          "stars": 28806
-        },
-        {
-          "date": "2026-10-26",
-          "stars": 28819
-        },
-        {
-          "date": "2026-10-27",
-          "stars": 28833
-        },
-        {
-          "date": "2026-10-28",
-          "stars": 28849
-        },
-        {
-          "date": "2026-10-29",
-          "stars": 28870
-        },
-        {
-          "date": "2026-10-30",
-          "stars": 28878
-        },
-        {
-          "date": "2026-10-31",
-          "stars": 28895
-        },
-        {
-          "date": "2026-11-01",
-          "stars": 28907
-        },
-        {
-          "date": "2026-11-02",
-          "stars": 28920
-        },
-        {
-          "date": "2026-11-03",
-          "stars": 28932
-        },
-        {
-          "date": "2026-11-04",
-          "stars": 28955
-        },
-        {
-          "date": "2026-11-05",
-          "stars": 28966
-        },
-        {
-          "date": "2026-11-06",
-          "stars": 28980
-        },
-        {
-          "date": "2026-11-07",
-          "stars": 28987
-        },
-        {
-          "date": "2026-11-08",
-          "stars": 28999
-        },
-        {
-          "date": "2026-11-09",
-          "stars": 29017
-        },
-        {
-          "date": "2026-11-10",
-          "stars": 29031
-        },
-        {
-          "date": "2026-11-11",
-          "stars": 29043
-        },
-        {
-          "date": "2026-11-12",
-          "stars": 29062
-        },
-        {
-          "date": "2026-11-13",
-          "stars": 29075
-        },
-        {
-          "date": "2026-11-14",
-          "stars": 29082
-        },
-        {
-          "date": "2026-11-15",
-          "stars": 29093
-        },
-        {
-          "date": "2026-11-16",
-          "stars": 29099
-        },
-        {
-          "date": "2026-11-17",
-          "stars": 29113
-        },
-        {
-          "date": "2026-11-18",
-          "stars": 29121
-        },
-        {
-          "date": "2026-11-19",
-          "stars": 29135
-        },
-        {
-          "date": "2026-11-20",
-          "stars": 29150
-        },
-        {
-          "date": "2026-11-21",
-          "stars": 29156
-        },
-        {
-          "date": "2026-11-22",
-          "stars": 29163
-        },
-        {
-          "date": "2026-11-23",
-          "stars": 29176
-        },
-        {
-          "date": "2026-11-24",
-          "stars": 29186
-        },
-        {
-          "date": "2026-11-25",
-          "stars": 29197
-        },
-        {
-          "date": "2026-11-26",
-          "stars": 29213
-        },
-        {
-          "date": "2026-11-27",
-          "stars": 29218
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 29220
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 29225
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 29243
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 29260
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 29266
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 29274
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 29276
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 29287
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 29295
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 29306
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 29321
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 29336
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 29525
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 29626
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 29664
-        },
-        {
-          "date": "2026-12-15",
-          "stars": 29706
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 29724
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 29745
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 29761
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 29769
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 29790
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 29801
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 29808
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 29823
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 29842
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 29863
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 29873
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 29878
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 29886
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 29890
-        }
-      ],
-      "rank": 3,
-      "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 8,
-          "momentum": 61
-        },
-        {
-          "date": "2026-09-29",
-          "rank": 7,
-          "momentum": 64
-        },
-        {
-          "date": "2026-09-30",
-          "rank": 6,
-          "momentum": 67
-        },
-        {
-          "date": "2026-10-01",
-          "rank": 7,
-          "momentum": 65
-        },
-        {
-          "date": "2026-10-02",
-          "rank": 7,
-          "momentum": 62
-        },
-        {
-          "date": "2026-10-03",
-          "rank": 7,
-          "momentum": 63
-        },
-        {
-          "date": "2026-10-04",
-          "rank": 8,
-          "momentum": 62
-        },
-        {
-          "date": "2026-10-05",
-          "rank": 8,
-          "momentum": 61
-        },
-        {
-          "date": "2026-10-06",
-          "rank": 7,
-          "momentum": 62
-        },
-        {
-          "date": "2026-10-08",
-          "rank": 7,
-          "momentum": 60
-        },
-        {
-          "date": "2026-10-09",
-          "rank": 7,
-          "momentum": 59
-        },
-        {
-          "date": "2026-10-10",
-          "rank": 9,
-          "momentum": 56
-        },
-        {
-          "date": "2026-10-11",
-          "rank": 9,
-          "momentum": 53
-        },
-        {
-          "date": "2026-10-12",
-          "rank": 11,
-          "momentum": 49
-        },
-        {
-          "date": "2026-10-13",
-          "rank": 10,
-          "momentum": 50
-        },
-        {
-          "date": "2026-10-14",
-          "rank": 10,
-          "momentum": 50
-        },
-        {
-          "date": "2026-10-15",
-          "rank": 10,
-          "momentum": 51
-        },
-        {
-          "date": "2026-10-16",
-          "rank": 10,
-          "momentum": 47
-        },
-        {
-          "date": "2026-10-17",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-18",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-19",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-20",
-          "rank": 10,
-          "momentum": 49
-        },
-        {
-          "date": "2026-10-21",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-22",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-23",
-          "rank": 10,
-          "momentum": 50
-        },
-        {
-          "date": "2026-10-24",
-          "rank": 10,
-          "momentum": 50
-        },
-        {
-          "date": "2026-10-25",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-26",
-          "rank": 10,
-          "momentum": 48
-        },
-        {
-          "date": "2026-10-27",
-          "rank": 10,
-          "momentum": 49
-        },
-        {
-          "date": "2026-10-28",
-          "rank": 9,
-          "momentum": 51
-        },
-        {
-          "date": "2026-10-29",
-          "rank": 9,
-          "momentum": 51
-        },
-        {
-          "date": "2026-10-30",
-          "rank": 8,
-          "momentum": 52
-        },
-        {
-          "date": "2026-10-31",
-          "rank": 8,
-          "momentum": 55
-        },
-        {
-          "date": "2026-11-01",
-          "rank": 8,
-          "momentum": 55
-        },
-        {
-          "date": "2026-11-02",
-          "rank": 8,
-          "momentum": 56
-        },
-        {
-          "date": "2026-11-03",
-          "rank": 8,
-          "momentum": 54
-        },
-        {
-          "date": "2026-11-04",
-          "rank": 8,
-          "momentum": 55
-        },
-        {
-          "date": "2026-11-05",
-          "rank": 6,
-          "momentum": 65
-        },
-        {
-          "date": "2026-11-06",
-          "rank": 6,
-          "momentum": 66
-        },
-        {
-          "date": "2026-11-07",
-          "rank": 6,
-          "momentum": 67
-        },
-        {
-          "date": "2026-11-08",
-          "rank": 6,
-          "momentum": 68
-        },
-        {
-          "date": "2026-11-09",
-          "rank": 6,
-          "momentum": 71
-        },
-        {
-          "date": "2026-11-10",
-          "rank": 6,
-          "momentum": 71
-        },
-        {
-          "date": "2026-11-11",
-          "rank": 6,
-          "momentum": 74
-        },
-        {
-          "date": "2026-11-12",
-          "rank": 6,
-          "momentum": 74
-        },
-        {
-          "date": "2026-11-13",
-          "rank": 6,
-          "momentum": 73
-        },
-        {
-          "date": "2026-11-14",
-          "rank": 6,
-          "momentum": 73
-        },
-        {
-          "date": "2026-11-15",
-          "rank": 6,
-          "momentum": 76
-        },
-        {
-          "date": "2026-11-16",
-          "rank": 6,
-          "momentum": 74
-        },
-        {
-          "date": "2026-11-17",
-          "rank": 5,
-          "momentum": 84
-        },
-        {
-          "date": "2026-11-18",
-          "rank": 5,
-          "momentum": 85
-        },
-        {
-          "date": "2026-11-19",
-          "rank": 5,
-          "momentum": 85
-        },
-        {
-          "date": "2026-11-20",
-          "rank": 5,
-          "momentum": 85
-        },
-        {
-          "date": "2026-11-21",
-          "rank": 5,
-          "momentum": 84
-        },
-        {
-          "date": "2026-11-22",
-          "rank": 6,
-          "momentum": 83
-        },
-        {
-          "date": "2026-11-23",
-          "rank": 6,
-          "momentum": 83
-        },
-        {
-          "date": "2026-11-24",
-          "rank": 5,
-          "momentum": 84
-        },
-        {
-          "date": "2026-11-25",
-          "rank": 5,
-          "momentum": 87
-        },
-        {
-          "date": "2026-11-26",
-          "rank": 5,
-          "momentum": 87
-        },
-        {
-          "date": "2026-11-27",
-          "rank": 5,
-          "momentum": 87
-        },
-        {
-          "date": "2026-11-28",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-11-29",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-11-30",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-02",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-03",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-04",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-05",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-06",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-07",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-08",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-10",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-11",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-12",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-13",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-14",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-15",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-16",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-17",
-          "rank": 1,
-          "momentum": 98
-        },
-        {
-          "date": "2026-12-18",
-          "rank": 1,
-          "momentum": 99
-        },
-        {
-          "date": "2026-12-19",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-20",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-21",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-22",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-23",
-          "rank": 1,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-24",
-          "rank": 2,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-25",
-          "rank": 2,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-26",
-          "rank": 2,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-27",
-          "rank": 2,
-          "momentum": 100
-        },
-        {
-          "date": "2026-12-28",
-          "rank": 3,
-          "momentum": 91
-        },
-        {
-          "date": "2026-12-29",
-          "rank": 3,
-          "momentum": 91
-        }
-      ],
-      "rank_prev": 3,
-      "rank_delta": 0,
-      "peak_rank": 1,
-      "tracked_days": 91
-    },
-    {
       "repo": "openai/codex",
       "name": "codex",
       "owner": "openai",
       "category": "CLI",
       "blurb": "OpenAI's open-source coding agent for the terminal.",
-      "stars": 140575,
-      "forks": 22265,
-      "open_issues": 31593,
+      "stars": 140721,
+      "forks": 22292,
+      "open_issues": 31747,
       "contributors": 786,
       "open_prs": 158,
       "release_cadence_days": null,
@@ -2626,21 +1757,17 @@
       "last_release_at": "2026-12-23T01:47:07Z",
       "monthly_commits": [
         880,
-        1225,
-        1609,
-        1278,
-        1431,
-        1492
+        1284,
+        1629,
+        1216,
+        1432,
+        1470
       ],
-      "recent4w_commits": 1492,
-      "prior4w_commits": 1431,
-      "commit_delta": 61,
+      "recent4w_commits": 1470,
+      "prior4w_commits": 1432,
+      "commit_delta": 38,
       "momentum": 90,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 126961
-        },
         {
           "date": "2026-09-29",
           "stars": 127096
@@ -2996,15 +2123,14 @@
         {
           "date": "2026-12-29",
           "stars": 140575
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 140721
         }
       ],
-      "rank": 4,
+      "rank": 3,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 1,
-          "momentum": 92
-        },
         {
           "date": "2026-09-29",
           "rank": 1,
@@ -3449,10 +2575,15 @@
           "date": "2026-12-29",
           "rank": 4,
           "momentum": 90
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 3,
+          "momentum": 90
         }
       ],
       "rank_prev": 4,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "peak_rank": 1,
       "tracked_days": 91
     },
@@ -3462,24 +2593,24 @@
       "owner": "sst",
       "category": "CLI",
       "blurb": "The open-source, provider-agnostic AI coding agent for the terminal.",
-      "stars": 237525,
-      "forks": 32940,
-      "open_issues": 3818,
-      "contributors": 1128,
-      "open_prs": 1493,
+      "stars": 237927,
+      "forks": 33013,
+      "open_issues": 3848,
+      "contributors": 1129,
+      "open_prs": 1497,
       "release_cadence_days": 1.4,
       "language": "Rust",
       "archived": false,
       "homepage": "https://opencode.ai",
       "html_url": "https://github.com/anomalyco/opencode",
-      "pushed_at": "2026-12-29T17:32:30Z",
+      "pushed_at": "2026-12-30T17:17:08Z",
       "last_release": "v2.7.0",
       "last_release_at": "2026-12-29T08:51:22Z",
       "monthly_commits": [
-        1510,
-        1935,
-        1517,
-        2283,
+        1444,
+        1999,
+        1497,
+        2320,
         3000,
         3000
       ],
@@ -3488,10 +2619,6 @@
       "commit_delta": 0,
       "momentum": 90,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 210592
-        },
         {
           "date": "2026-09-29",
           "stars": 210805
@@ -3847,15 +2974,14 @@
         {
           "date": "2026-12-29",
           "stars": 237525
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 237927
         }
       ],
-      "rank": 5,
+      "rank": 4,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 7,
-          "momentum": 61
-        },
         {
           "date": "2026-09-29",
           "rank": 8,
@@ -4300,10 +3426,866 @@
           "date": "2026-12-29",
           "rank": 5,
           "momentum": 90
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 4,
+          "momentum": 90
         }
       ],
       "rank_prev": 5,
-      "rank_delta": 0,
+      "rank_delta": 1,
+      "peak_rank": 1,
+      "tracked_days": 91
+    },
+    {
+      "repo": "charmbracelet/crush",
+      "name": "crush",
+      "owner": "charmbracelet",
+      "category": "CLI",
+      "blurb": "Charm's glamorous terminal-based AI coding agent.",
+      "stars": 29898,
+      "forks": 2453,
+      "open_issues": 664,
+      "contributors": 180,
+      "open_prs": 370,
+      "release_cadence_days": 6.9,
+      "language": "Go",
+      "archived": false,
+      "homepage": "https://crush.charm.land",
+      "html_url": "https://github.com/charmbracelet/crush",
+      "pushed_at": "2026-12-30T17:02:20Z",
+      "last_release": "v1.2.1",
+      "last_release_at": "2026-12-24T21:42:20Z",
+      "monthly_commits": [
+        319,
+        117,
+        180,
+        156,
+        491,
+        497
+      ],
+      "recent4w_commits": 497,
+      "prior4w_commits": 491,
+      "commit_delta": 6,
+      "momentum": 90,
+      "stars_history": [
+        {
+          "date": "2026-09-29",
+          "stars": 28360
+        },
+        {
+          "date": "2026-09-30",
+          "stars": 28386
+        },
+        {
+          "date": "2026-10-01",
+          "stars": 28434
+        },
+        {
+          "date": "2026-10-02",
+          "stars": 28450
+        },
+        {
+          "date": "2026-10-03",
+          "stars": 28471
+        },
+        {
+          "date": "2026-10-04",
+          "stars": 28482
+        },
+        {
+          "date": "2026-10-05",
+          "stars": 28496
+        },
+        {
+          "date": "2026-10-06",
+          "stars": 28505
+        },
+        {
+          "date": "2026-10-08",
+          "stars": 28546
+        },
+        {
+          "date": "2026-10-09",
+          "stars": 28567
+        },
+        {
+          "date": "2026-10-10",
+          "stars": 28588
+        },
+        {
+          "date": "2026-10-11",
+          "stars": 28594
+        },
+        {
+          "date": "2026-10-12",
+          "stars": 28603
+        },
+        {
+          "date": "2026-10-13",
+          "stars": 28625
+        },
+        {
+          "date": "2026-10-14",
+          "stars": 28632
+        },
+        {
+          "date": "2026-10-15",
+          "stars": 28656
+        },
+        {
+          "date": "2026-10-16",
+          "stars": 28675
+        },
+        {
+          "date": "2026-10-17",
+          "stars": 28680
+        },
+        {
+          "date": "2026-10-18",
+          "stars": 28687
+        },
+        {
+          "date": "2026-10-19",
+          "stars": 28706
+        },
+        {
+          "date": "2026-10-20",
+          "stars": 28725
+        },
+        {
+          "date": "2026-10-21",
+          "stars": 28732
+        },
+        {
+          "date": "2026-10-22",
+          "stars": 28750
+        },
+        {
+          "date": "2026-10-23",
+          "stars": 28769
+        },
+        {
+          "date": "2026-10-24",
+          "stars": 28785
+        },
+        {
+          "date": "2026-10-25",
+          "stars": 28806
+        },
+        {
+          "date": "2026-10-26",
+          "stars": 28819
+        },
+        {
+          "date": "2026-10-27",
+          "stars": 28833
+        },
+        {
+          "date": "2026-10-28",
+          "stars": 28849
+        },
+        {
+          "date": "2026-10-29",
+          "stars": 28870
+        },
+        {
+          "date": "2026-10-30",
+          "stars": 28878
+        },
+        {
+          "date": "2026-10-31",
+          "stars": 28895
+        },
+        {
+          "date": "2026-11-01",
+          "stars": 28907
+        },
+        {
+          "date": "2026-11-02",
+          "stars": 28920
+        },
+        {
+          "date": "2026-11-03",
+          "stars": 28932
+        },
+        {
+          "date": "2026-11-04",
+          "stars": 28955
+        },
+        {
+          "date": "2026-11-05",
+          "stars": 28966
+        },
+        {
+          "date": "2026-11-06",
+          "stars": 28980
+        },
+        {
+          "date": "2026-11-07",
+          "stars": 28987
+        },
+        {
+          "date": "2026-11-08",
+          "stars": 28999
+        },
+        {
+          "date": "2026-11-09",
+          "stars": 29017
+        },
+        {
+          "date": "2026-11-10",
+          "stars": 29031
+        },
+        {
+          "date": "2026-11-11",
+          "stars": 29043
+        },
+        {
+          "date": "2026-11-12",
+          "stars": 29062
+        },
+        {
+          "date": "2026-11-13",
+          "stars": 29075
+        },
+        {
+          "date": "2026-11-14",
+          "stars": 29082
+        },
+        {
+          "date": "2026-11-15",
+          "stars": 29093
+        },
+        {
+          "date": "2026-11-16",
+          "stars": 29099
+        },
+        {
+          "date": "2026-11-17",
+          "stars": 29113
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 29121
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 29135
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 29150
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 29156
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 29163
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 29176
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 29186
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 29197
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 29213
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 29218
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 29220
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 29225
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 29243
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 29260
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 29266
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 29274
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 29276
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 29287
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 29295
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 29306
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 29321
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 29336
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 29525
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 29626
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 29664
+        },
+        {
+          "date": "2026-12-15",
+          "stars": 29706
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 29724
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 29745
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 29761
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 29769
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 29790
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 29801
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 29808
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 29823
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 29842
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 29863
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 29873
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 29878
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 29886
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 29890
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 29898
+        }
+      ],
+      "rank": 5,
+      "rank_history": [
+        {
+          "date": "2026-09-29",
+          "rank": 7,
+          "momentum": 64
+        },
+        {
+          "date": "2026-09-30",
+          "rank": 6,
+          "momentum": 67
+        },
+        {
+          "date": "2026-10-01",
+          "rank": 7,
+          "momentum": 65
+        },
+        {
+          "date": "2026-10-02",
+          "rank": 7,
+          "momentum": 62
+        },
+        {
+          "date": "2026-10-03",
+          "rank": 7,
+          "momentum": 63
+        },
+        {
+          "date": "2026-10-04",
+          "rank": 8,
+          "momentum": 62
+        },
+        {
+          "date": "2026-10-05",
+          "rank": 8,
+          "momentum": 61
+        },
+        {
+          "date": "2026-10-06",
+          "rank": 7,
+          "momentum": 62
+        },
+        {
+          "date": "2026-10-08",
+          "rank": 7,
+          "momentum": 60
+        },
+        {
+          "date": "2026-10-09",
+          "rank": 7,
+          "momentum": 59
+        },
+        {
+          "date": "2026-10-10",
+          "rank": 9,
+          "momentum": 56
+        },
+        {
+          "date": "2026-10-11",
+          "rank": 9,
+          "momentum": 53
+        },
+        {
+          "date": "2026-10-12",
+          "rank": 11,
+          "momentum": 49
+        },
+        {
+          "date": "2026-10-13",
+          "rank": 10,
+          "momentum": 50
+        },
+        {
+          "date": "2026-10-14",
+          "rank": 10,
+          "momentum": 50
+        },
+        {
+          "date": "2026-10-15",
+          "rank": 10,
+          "momentum": 51
+        },
+        {
+          "date": "2026-10-16",
+          "rank": 10,
+          "momentum": 47
+        },
+        {
+          "date": "2026-10-17",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-18",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-19",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-20",
+          "rank": 10,
+          "momentum": 49
+        },
+        {
+          "date": "2026-10-21",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-22",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-23",
+          "rank": 10,
+          "momentum": 50
+        },
+        {
+          "date": "2026-10-24",
+          "rank": 10,
+          "momentum": 50
+        },
+        {
+          "date": "2026-10-25",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-26",
+          "rank": 10,
+          "momentum": 48
+        },
+        {
+          "date": "2026-10-27",
+          "rank": 10,
+          "momentum": 49
+        },
+        {
+          "date": "2026-10-28",
+          "rank": 9,
+          "momentum": 51
+        },
+        {
+          "date": "2026-10-29",
+          "rank": 9,
+          "momentum": 51
+        },
+        {
+          "date": "2026-10-30",
+          "rank": 8,
+          "momentum": 52
+        },
+        {
+          "date": "2026-10-31",
+          "rank": 8,
+          "momentum": 55
+        },
+        {
+          "date": "2026-11-01",
+          "rank": 8,
+          "momentum": 55
+        },
+        {
+          "date": "2026-11-02",
+          "rank": 8,
+          "momentum": 56
+        },
+        {
+          "date": "2026-11-03",
+          "rank": 8,
+          "momentum": 54
+        },
+        {
+          "date": "2026-11-04",
+          "rank": 8,
+          "momentum": 55
+        },
+        {
+          "date": "2026-11-05",
+          "rank": 6,
+          "momentum": 65
+        },
+        {
+          "date": "2026-11-06",
+          "rank": 6,
+          "momentum": 66
+        },
+        {
+          "date": "2026-11-07",
+          "rank": 6,
+          "momentum": 67
+        },
+        {
+          "date": "2026-11-08",
+          "rank": 6,
+          "momentum": 68
+        },
+        {
+          "date": "2026-11-09",
+          "rank": 6,
+          "momentum": 71
+        },
+        {
+          "date": "2026-11-10",
+          "rank": 6,
+          "momentum": 71
+        },
+        {
+          "date": "2026-11-11",
+          "rank": 6,
+          "momentum": 74
+        },
+        {
+          "date": "2026-11-12",
+          "rank": 6,
+          "momentum": 74
+        },
+        {
+          "date": "2026-11-13",
+          "rank": 6,
+          "momentum": 73
+        },
+        {
+          "date": "2026-11-14",
+          "rank": 6,
+          "momentum": 73
+        },
+        {
+          "date": "2026-11-15",
+          "rank": 6,
+          "momentum": 76
+        },
+        {
+          "date": "2026-11-16",
+          "rank": 6,
+          "momentum": 74
+        },
+        {
+          "date": "2026-11-17",
+          "rank": 5,
+          "momentum": 84
+        },
+        {
+          "date": "2026-11-18",
+          "rank": 5,
+          "momentum": 85
+        },
+        {
+          "date": "2026-11-19",
+          "rank": 5,
+          "momentum": 85
+        },
+        {
+          "date": "2026-11-20",
+          "rank": 5,
+          "momentum": 85
+        },
+        {
+          "date": "2026-11-21",
+          "rank": 5,
+          "momentum": 84
+        },
+        {
+          "date": "2026-11-22",
+          "rank": 6,
+          "momentum": 83
+        },
+        {
+          "date": "2026-11-23",
+          "rank": 6,
+          "momentum": 83
+        },
+        {
+          "date": "2026-11-24",
+          "rank": 5,
+          "momentum": 84
+        },
+        {
+          "date": "2026-11-25",
+          "rank": 5,
+          "momentum": 87
+        },
+        {
+          "date": "2026-11-26",
+          "rank": 5,
+          "momentum": 87
+        },
+        {
+          "date": "2026-11-27",
+          "rank": 5,
+          "momentum": 87
+        },
+        {
+          "date": "2026-11-28",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-11-29",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-11-30",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-02",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-03",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-04",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-05",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-06",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-08",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-10",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-11",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-12",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-13",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-14",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-15",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-16",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-17",
+          "rank": 1,
+          "momentum": 98
+        },
+        {
+          "date": "2026-12-18",
+          "rank": 1,
+          "momentum": 99
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 2,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 2,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 2,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 2,
+          "momentum": 100
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 3,
+          "momentum": 91
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 3,
+          "momentum": 91
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 5,
+          "momentum": 90
+        }
+      ],
+      "rank_prev": 3,
+      "rank_delta": -2,
       "peak_rank": 1,
       "tracked_days": 91
     },
@@ -4313,11 +4295,11 @@
       "owner": "OpenHands",
       "category": "Autonomous",
       "blurb": "A platform for autonomous software-engineering agents.",
-      "stars": 96658,
-      "forks": 13037,
-      "open_issues": 1556,
+      "stars": 96720,
+      "forks": 13046,
+      "open_issues": 1557,
       "contributors": 619,
-      "open_prs": 751,
+      "open_prs": 749,
       "release_cadence_days": 1.7,
       "language": "TypeScript",
       "archived": false,
@@ -4327,22 +4309,18 @@
       "last_release": "v1.60.0",
       "last_release_at": "2026-12-24T11:55:30Z",
       "monthly_commits": [
-        241,
-        177,
-        244,
-        449,
-        458,
-        381
+        235,
+        186,
+        243,
+        450,
+        470,
+        360
       ],
-      "recent4w_commits": 381,
-      "prior4w_commits": 458,
-      "commit_delta": -77,
-      "momentum": 86,
+      "recent4w_commits": 360,
+      "prior4w_commits": 470,
+      "commit_delta": -110,
+      "momentum": 82,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 89394
-        },
         {
           "date": "2026-09-29",
           "stars": 89512
@@ -4698,15 +4676,14 @@
         {
           "date": "2026-12-29",
           "stars": 96658
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 96720
         }
       ],
       "rank": 6,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 5,
-          "momentum": 69
-        },
         {
           "date": "2026-09-29",
           "rank": 5,
@@ -5151,6 +5128,11 @@
           "date": "2026-12-29",
           "rank": 6,
           "momentum": 86
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 6,
+          "momentum": 82
         }
       ],
       "rank_prev": 6,
@@ -5164,36 +5146,32 @@
       "owner": "anthropics",
       "category": "CLI",
       "blurb": "Anthropic's agentic coding tool that lives in your terminal.",
-      "stars": 160895,
-      "forks": 24914,
-      "open_issues": 12869,
+      "stars": 160990,
+      "forks": 24922,
+      "open_issues": 12892,
       "contributors": 60,
-      "open_prs": 603,
+      "open_prs": 601,
       "release_cadence_days": 0.5,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://code.claude.com/docs/en/overview",
       "html_url": "https://github.com/anthropics/claude-code",
-      "pushed_at": "2026-12-29T06:20:04Z",
+      "pushed_at": "2026-12-30T07:35:49Z",
       "last_release": "v2.1.358",
       "last_release_at": "2026-12-24T03:55:01Z",
       "monthly_commits": [
-        26,
-        29,
-        152,
-        61,
-        230,
-        153
+        23,
+        30,
+        156,
+        57,
+        232,
+        154
       ],
-      "recent4w_commits": 153,
-      "prior4w_commits": 230,
-      "commit_delta": -77,
+      "recent4w_commits": 154,
+      "prior4w_commits": 232,
+      "commit_delta": -78,
       "momentum": 53,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 148455
-        },
         {
           "date": "2026-09-29",
           "stars": 148570
@@ -5549,15 +5527,14 @@
         {
           "date": "2026-12-29",
           "stars": 160895
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 160990
         }
       ],
       "rank": 7,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 6,
-          "momentum": 64
-        },
         {
           "date": "2026-09-29",
           "rank": 6,
@@ -6002,6 +5979,11 @@
           "date": "2026-12-29",
           "rank": 7,
           "momentum": 53
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 7,
+          "momentum": 53
         }
       ],
       "rank_prev": 7,
@@ -6015,11 +5997,11 @@
       "owner": "block",
       "category": "CLI",
       "blurb": "Block's open, extensible AI agent that codes and runs tasks.",
-      "stars": 58361,
-      "forks": 6862,
-      "open_issues": 740,
-      "contributors": 741,
-      "open_prs": 215,
+      "stars": 58395,
+      "forks": 6871,
+      "open_issues": 744,
+      "contributors": 740,
+      "open_prs": 214,
       "release_cadence_days": 2.2,
       "language": "Rust",
       "archived": false,
@@ -6029,22 +6011,18 @@
       "last_release": "v1.64.0",
       "last_release_at": "2026-12-17T17:58:54Z",
       "monthly_commits": [
-        253,
-        338,
-        207,
-        147,
-        245,
-        113
+        252,
+        359,
+        185,
+        152,
+        243,
+        109
       ],
-      "recent4w_commits": 113,
-      "prior4w_commits": 245,
-      "commit_delta": -132,
-      "momentum": 45,
+      "recent4w_commits": 109,
+      "prior4w_commits": 243,
+      "commit_delta": -134,
+      "momentum": 44,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 54737
-        },
         {
           "date": "2026-09-29",
           "stars": 54770
@@ -6400,15 +6378,14 @@
         {
           "date": "2026-12-29",
           "stars": 58361
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 58395
         }
       ],
       "rank": 8,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 9,
-          "momentum": 58
-        },
         {
           "date": "2026-09-29",
           "rank": 9,
@@ -6853,6 +6830,11 @@
           "date": "2026-12-29",
           "rank": 8,
           "momentum": 45
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 8,
+          "momentum": 44
         }
       ],
       "rank_prev": 8,
@@ -6866,36 +6848,32 @@
       "owner": "google-gemini",
       "category": "CLI",
       "blurb": "Google's open-source AI agent that brings Gemini to your terminal.",
-      "stars": 110387,
-      "forks": 15260,
-      "open_issues": 951,
-      "contributors": 709,
+      "stars": 110440,
+      "forks": 15270,
+      "open_issues": 960,
+      "contributors": 711,
       "open_prs": 361,
       "release_cadence_days": 2.0,
       "language": "TypeScript",
       "archived": false,
       "homepage": "https://geminicli.com",
       "html_url": "https://github.com/google-gemini/gemini-cli",
-      "pushed_at": "2026-12-28T00:42:32Z",
+      "pushed_at": "2026-12-30T00:34:06Z",
       "last_release": "v0.74.1",
       "last_release_at": "2026-12-17T20:49:21Z",
       "monthly_commits": [
         46,
         60,
-        60,
-        114,
-        83,
-        40
+        62,
+        116,
+        79,
+        41
       ],
-      "recent4w_commits": 40,
-      "prior4w_commits": 83,
-      "commit_delta": -43,
-      "momentum": 35,
+      "recent4w_commits": 41,
+      "prior4w_commits": 79,
+      "commit_delta": -38,
+      "momentum": 36,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 107173
-        },
         {
           "date": "2026-09-29",
           "stars": 107186
@@ -7251,15 +7229,14 @@
         {
           "date": "2026-12-29",
           "stars": 110387
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 110440
         }
       ],
       "rank": 9,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 11,
-          "momentum": 41
-        },
         {
           "date": "2026-09-29",
           "rank": 11,
@@ -7704,6 +7681,11 @@
           "date": "2026-12-29",
           "rank": 9,
           "momentum": 35
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 9,
+          "momentum": 36
         }
       ],
       "rank_prev": 9,
@@ -7717,11 +7699,11 @@
       "owner": "cline",
       "category": "IDE / Editor",
       "blurb": "Autonomous coding agent right in your IDE (VS Code).",
-      "stars": 72433,
-      "forks": 8294,
-      "open_issues": 1928,
-      "contributors": 357,
-      "open_prs": 1026,
+      "stars": 72450,
+      "forks": 8300,
+      "open_issues": 1940,
+      "contributors": 356,
+      "open_prs": 1034,
       "release_cadence_days": 0.0,
       "language": "TypeScript",
       "archived": false,
@@ -7731,22 +7713,18 @@
       "last_release": "v4.1.30",
       "last_release_at": "2026-12-16T20:55:44Z",
       "monthly_commits": [
-        366,
-        365,
+        380,
+        357,
         324,
-        230,
-        74,
+        223,
+        70,
         22
       ],
       "recent4w_commits": 22,
-      "prior4w_commits": 74,
-      "commit_delta": -52,
+      "prior4w_commits": 70,
+      "commit_delta": -48,
       "momentum": 31,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 69487
-        },
         {
           "date": "2026-09-29",
           "stars": 69552
@@ -8102,15 +8080,14 @@
         {
           "date": "2026-12-29",
           "stars": 72433
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 72450
         }
       ],
       "rank": 10,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 4,
-          "momentum": 72
-        },
         {
           "date": "2026-09-29",
           "rank": 4,
@@ -8555,6 +8532,11 @@
           "date": "2026-12-29",
           "rank": 10,
           "momentum": 31
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 10,
+          "momentum": 31
         }
       ],
       "rank_prev": 10,
@@ -8568,8 +8550,8 @@
       "owner": "yetone",
       "category": "IDE / Editor",
       "blurb": "Cursor-style AI coding, natively in Neovim.",
-      "stars": 18228,
-      "forks": 892,
+      "stars": 18229,
+      "forks": 893,
       "open_issues": 53,
       "contributors": 315,
       "open_prs": 31,
@@ -8584,20 +8566,16 @@
       "monthly_commits": [
         37,
         54,
-        106,
-        105,
-        172,
-        25
+        115,
+        115,
+        154,
+        24
       ],
-      "recent4w_commits": 25,
-      "prior4w_commits": 172,
-      "commit_delta": -147,
+      "recent4w_commits": 24,
+      "prior4w_commits": 154,
+      "commit_delta": -130,
       "momentum": 27,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 18166
-        },
         {
           "date": "2026-09-29",
           "stars": 18168
@@ -8953,15 +8931,14 @@
         {
           "date": "2026-12-29",
           "stars": 18228
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 18229
         }
       ],
       "rank": 11,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 10,
-          "momentum": 57
-        },
         {
           "date": "2026-09-29",
           "rank": 10,
@@ -9406,6 +9383,11 @@
           "date": "2026-12-29",
           "rank": 11,
           "momentum": 27
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 11,
+          "momentum": 27
         }
       ],
       "rank_prev": 11,
@@ -9419,11 +9401,11 @@
       "owner": "continuedev",
       "category": "IDE / Editor",
       "blurb": "Build, share & run custom AI code agents inside your IDE.",
-      "stars": 36752,
-      "forks": 5663,
-      "open_issues": 905,
+      "stars": 36758,
+      "forks": 5665,
+      "open_issues": 906,
       "contributors": 507,
-      "open_prs": 666,
+      "open_prs": 667,
       "release_cadence_days": 3.3,
       "language": "TypeScript",
       "archived": false,
@@ -9445,10 +9427,6 @@
       "commit_delta": 0,
       "momentum": 18,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 36054
-        },
         {
           "date": "2026-09-29",
           "stars": 36062
@@ -9804,15 +9782,14 @@
         {
           "date": "2026-12-29",
           "stars": 36752
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 36758
         }
       ],
       "rank": 12,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 12,
-          "momentum": 28
-        },
         {
           "date": "2026-09-29",
           "rank": 12,
@@ -10257,6 +10234,11 @@
           "date": "2026-12-29",
           "rank": 12,
           "momentum": 18
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 12,
+          "momentum": 18
         }
       ],
       "rank_prev": 12,
@@ -10270,9 +10252,9 @@
       "owner": "Aider-AI",
       "category": "CLI",
       "blurb": "AI pair programming in your terminal \u2014 edits across your repo.",
-      "stars": 50647,
-      "forks": 5222,
-      "open_issues": 2103,
+      "stars": 50653,
+      "forks": 5228,
+      "open_issues": 2094,
       "contributors": 182,
       "open_prs": 644,
       "release_cadence_days": 10.6,
@@ -10296,10 +10278,6 @@
       "commit_delta": 0,
       "momentum": 10,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 49240
-        },
         {
           "date": "2026-09-29",
           "stars": 49273
@@ -10655,15 +10633,14 @@
         {
           "date": "2026-12-29",
           "stars": 50647
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 50653
         }
       ],
       "rank": 13,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 13,
-          "momentum": 10
-        },
         {
           "date": "2026-09-29",
           "rank": 13,
@@ -11108,6 +11085,11 @@
           "date": "2026-12-29",
           "rank": 13,
           "momentum": 10
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 13,
+          "momentum": 10
         }
       ],
       "rank_prev": 13,
@@ -11121,11 +11103,11 @@
       "owner": "SWE-agent",
       "category": "Autonomous",
       "blurb": "Princeton's agent that fixes real GitHub issues autonomously.",
-      "stars": 21051,
-      "forks": 2309,
-      "open_issues": 207,
+      "stars": 21052,
+      "forks": 2308,
+      "open_issues": 208,
       "contributors": 101,
-      "open_prs": 134,
+      "open_prs": 135,
       "release_cadence_days": 16.9,
       "language": "Python",
       "archived": false,
@@ -11147,10 +11129,6 @@
       "commit_delta": 0,
       "momentum": 10,
       "stars_history": [
-        {
-          "date": "2026-09-28",
-          "stars": 20436
-        },
         {
           "date": "2026-09-29",
           "stars": 20446
@@ -11506,15 +11484,14 @@
         {
           "date": "2026-12-29",
           "stars": 21051
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 21052
         }
       ],
       "rank": 14,
       "rank_history": [
-        {
-          "date": "2026-09-28",
-          "rank": 14,
-          "momentum": 10
-        },
         {
           "date": "2026-09-29",
           "rank": 14,
@@ -11957,6 +11934,11 @@
         },
         {
           "date": "2026-12-29",
+          "rank": 14,
+          "momentum": 10
+        },
+        {
+          "date": "2026-12-30",
           "rank": 14,
           "momentum": 10
         }
